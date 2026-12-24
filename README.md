@@ -140,6 +140,7 @@ Do not forget to read the official [blog](https://blog.quasar.dev/).
 | [Custom Extra Icons](https://github.com/vladyslav-mikhieiev/quasar-app-extension-custom-extra-icons) | A Quasar Framework extension that allows you to convert SVG icons into a [Quasar-compatible format](https://quasar.dev/vue-components/icon#svg-icon-format). Once converted, your icons work just like any other Quasar icon, which means you can control their size and color using Quasar's components with built-in props and classes. |
 | [Restboard](https://restboard.github.io/) | An application booster to quickly create admin panels from existing APIs |
 | [Icon Diet](https://github.com/CCTVcalc/icon-diet) |  Optimize and reduce icon bundle sizes in your apps |
+| [Plandalf](https://github.com/plandalf/quasar-app-extension-plandalf), [Setup guide](https://plandalf.com/docs/frameworks/quasar) | Components for a Buy button, a checkout in the page and a deadline timer, with payments through your own Stripe account | v1.0.0 |
 
 # Other Community Components and Tools
 > For older Quasar versions or not supplied through a Quasar App Extension
